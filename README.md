@@ -1,5 +1,10 @@
 # AttachéCase#3
 
+> [!IMPORTANT]
+> **Looking for the latest version?**
+> AttacheCase 5 is now available for Windows and macOS.
+> 👉 [Download the latest release from the official website](https://hibara.jp/en/software/attachecase/)
+
 File encryption software for Windows XP/Vista/7/8/10.  
 
 ![main icon & main form](./image/readme/main-icon-and-main-form.png)
